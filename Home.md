@@ -10,7 +10,7 @@ CAFE 디저트가 자판기 안으로! 자판기가 있는 그곳이 바로 CAFE
    
 
 > #### **1. 서비스**
->   > * 프로젝트 설명
+>   > * [프로젝트 설명](https://github.com/2022OSS-TeamProject-Jinsung-Min/Team_Project/wiki/프로젝트-설명 "프로젝트 설명")
 >   > * 사용 가이드
 >   > * 기술 상세   
    
