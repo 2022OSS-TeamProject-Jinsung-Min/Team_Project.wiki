@@ -22,11 +22,11 @@ CAFE 디저트가 자판기 안으로! 자판기가 있는 그곳이 바로 CAFE
    
 
 > #### **3. 협업**
->   > * 개발일지
->   > * 프로젝트 참여자   
+>   > * [개발일지](https://github.com/2022OSS-TeamProject-Jinsung-Min/Team_Project/wiki/개발일지 "개발일지")
+>   > * [프로젝트 참여자](https://github.com/2022OSS-TeamProject-Jinsung-Min/Team_Project/wiki/프로젝트-참여자 "프로젝트 참여자")   
    
 
-> #### **4. 회고**   
+> #### **4. [회고](https://github.com/2022OSS-TeamProject-Jinsung-Min/Team_Project/wiki/회고 "회고")   **   
    
 
 ### **Who Are We**   
